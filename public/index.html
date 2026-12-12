@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SanLaundry — Laundry Kiloan Antar-Jemput</title>
+  <meta name="description" content="SanLaundry, laundry kiloan Rp15.000/kg. Pesan lewat WhatsApp, cucian dijemput, dicuci bersih, dan diantar kembali.">
+  <meta name="theme-color" content="#F4EEE1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SanLaundry — Laundry Kiloan Antar-Jemput">
+  <meta property="og:description" content="Laundry kiloan Rp15.000/kg. Pesan lewat WhatsApp, dijemput, dicuci, diantar.">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233F5E4A'/%3E%3Ccircle cx='32' cy='35' r='15' fill='none' stroke='%23F4EEE1' stroke-width='4'/%3E%3Ccircle cx='20' cy='13' r='3' fill='%23F4EEE1'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="SanLaundry, kembali ke atas">SanLaundry</a>
+      <nav class="nav__links" aria-label="Menu utama">
+        <a href="#layanan">Layanan</a>
+        <span aria-hidden="true">/</span>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <span aria-hidden="true">/</span>
+        <a href="#tentang">Tentang</a>
+      </nav>
+      <a class="btn btn--solid btn--small" data-wa target="_blank" rel="noopener"
+         href="https://wa.me/6282110233248?text=Halo%20SanLaundry%2C%20saya%20mau%20booking%20laundry%20kiloan.">Booking</a>
+    </div>
+    <div class="nav__progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero: cerita scroll empat babak ===== -->
+    <section class="hero" aria-label="SanLaundry">
+      <div class="hero__stage">
+        <div class="hero__bg"></div>
+        <div class="hero__inner">
+
+          <!-- Lapisan adegan. Bisa diganti video atau rangkaian gambar render. -->
+          <div class="hero__scene">
+            <svg id="scene" viewBox="0 0 640 560" preserveAspectRatio="xMaxYMax meet" role="img"
+                 aria-label="Ilustrasi mesin cuci dan tumpukan pakaian terlipat rapi">
+              <defs>
+                <linearGradient id="gMachine" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#FFFFFF"/>
+                  <stop offset="1" stop-color="#EDEFEA"/>
+                </linearGradient>
+                <linearGradient id="gRing" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#F7F7F4"/>
+                  <stop offset=".5" stop-color="#BFC3BD"/>
+                  <stop offset="1" stop-color="#ECEEE9"/>
+                </linearGradient>
+                <radialGradient id="gGlass" cx=".42" cy=".38" r=".75">
+                  <stop offset="0" stop-color="#E3E6E1"/>
+                  <stop offset="1" stop-color="#99A09A"/>
+                </radialGradient>
+                <linearGradient id="gBottle" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#B5D2C0"/>
+                  <stop offset="1" stop-color="#9CC0AC"/>
+                </linearGradient>
+                <filter id="soft" x="-30%" y="-80%" width="160%" height="260%">
+                  <feGaussianBlur stdDeviation="9"/>
+                </filter>
+                <clipPath id="drumClip"><circle cx="450" cy="280" r="68"/></clipPath>
+              </defs>
+
+              <!-- alas mesin cuci -->
+              <ellipse cx="450" cy="492" rx="178" ry="16" fill="#3F5E4A" opacity=".16" filter="url(#soft)"/>
+              <path d="M290 440v34a160 22 0 0 0 320 0v-34z" fill="#FFFFFF" opacity=".5"/>
+              <ellipse cx="450" cy="440" rx="160" ry="22" fill="#FFFFFF" opacity=".78"/>
+
+              <!-- mesin cuci -->
+              <g id="machine">
+                <ellipse cx="450" cy="440" rx="122" ry="10" fill="#3F5E4A" opacity=".18" filter="url(#soft)"/>
+                <rect x="335" y="70" width="230" height="368" rx="14" fill="url(#gMachine)" stroke="#D5D8D0"/>
+                <path d="M335 130h230" stroke="#DDE0D9"/>
+                <rect x="350" y="86" width="62" height="28" rx="5" fill="#F4F5F1" stroke="#D9DCD5"/>
+                <path d="M360 106h42" stroke="#D9DCD5" stroke-linecap="round"/>
+                <circle cx="448" cy="100" r="13" fill="url(#gRing)" stroke="#C6CAC3"/>
+                <path d="M448 90v7" stroke="#8D938C" stroke-width="2" stroke-linecap="round"/>
+                <rect x="478" y="86" width="72" height="28" rx="5" fill="#2E332F"/>
+                <rect x="486" y="94" width="20" height="12" rx="2" fill="#BFD8C8"/>
+                <rect x="511" y="94" width="8" height="12" rx="2" fill="#5A625C"/>
+                <rect x="523" y="94" width="8" height="12" rx="2" fill="#5A625C"/>
+                <rect x="535" y="94" width="8" height="12" rx="2" fill="#5A625C"/>
+
+                <circle cx="450" cy="280" r="94" fill="url(#gRing)" stroke="#C3C7C0"/>
+                <circle cx="450" cy="280" r="74" fill="#8C938D"/>
+                <circle cx="450" cy="280" r="70" fill="url(#gGlass)"/>
+                <g clip-path="url(#drumClip)">
+                  <g id="drum">
+                    <rect x="442" y="214" width="16" height="48" rx="8" fill="#F1F3EE" opacity=".85"/>
+                    <rect x="442" y="214" width="16" height="48" rx="8" fill="#F1F3EE" opacity=".85" transform="rotate(120 450 280)"/>
+                    <rect x="442" y="214" width="16" height="48" rx="8" fill="#F1F3EE" opacity=".85" transform="rotate(240 450 280)"/>
+                    <circle cx="450" cy="280" r="11" fill="#F1F3EE" opacity=".9"/>
+                    <g id="drumClothes" opacity="0">
+                      <path d="M392 296c10-26 44-30 62-12 20-16 52-4 56 20 4 26-22 46-58 46s-68-24-60-54z" fill="#EFE3C8"/>
+                      <path d="M440 300c14-18 48-14 58 8 8 20-10 38-34 36-24-2-38-24-24-44z" fill="#BFD8C8"/>
+                      <path d="M398 306c8-14 30-14 38 2 6 14-4 28-20 28s-26-16-18-30z" fill="#FBFAF5"/>
+                    </g>
+                  </g>
+                </g>
+                <path d="M404 250a58 58 0 0 1 40-32" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+                <rect x="540" y="266" width="10" height="28" rx="5" fill="#CDD1CA"/>
+                <rect x="350" y="398" width="42" height="26" rx="5" fill="#F4F5F1" stroke="#D9DCD5"/>
+              </g>
+
+              <!-- babak 1: keranjang pakaian kusut -->
+              <g id="basket" opacity="0">
+                <ellipse cx="250" cy="474" rx="64" ry="8" fill="#3F5E4A" opacity=".2" filter="url(#soft)"/>
+                <path d="M205 352c-5-34 27-52 47-40 16-16 48-2 46 38l-6 90q-42 12-82 0z" fill="#EFE3C8"/>
+                <path d="M236 350c4-28 44-32 64-4l-4 106q-26 10-52 4z" fill="#BFD8C8"/>
+                <path d="M204 372c10-20 36-16 42 8l-6 78q-18 2-28-6z" fill="#FBFAF5"/>
+                <path d="M258 330c6 20 2 44-8 62M280 352c-2 26 4 50 0 78" fill="none" stroke="#3F5E4A" stroke-opacity=".14" stroke-linecap="round"/>
+                <path d="M196 350h108l-12 118q-42 10-84 0z" fill="#FFFFFF" fill-opacity=".34" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="2"/>
+                <path d="M196 350h108" stroke="#C9D2C8" stroke-width="2" stroke-linecap="round"/>
+                <path d="M210 364l8 92" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+              </g>
+
+              <!-- pakaian yang terbang masuk ke drum -->
+              <g class="fly" data-cx="240" data-cy="318" opacity="0">
+                <path transform="translate(240 318)" d="M-24 4c-2-18 18-26 30-18 14-6 22 12 12 24-12 12-38 12-42-6z" fill="#EFE3C8"/>
+              </g>
+              <g class="fly" data-cx="274" data-cy="326" opacity="0">
+                <path transform="translate(274 326)" d="M-22 2c0-16 20-22 30-12 12-4 18 12 8 22-12 10-36 8-38-10z" fill="#BFD8C8"/>
+              </g>
+              <g class="fly" data-cx="222" data-cy="344" opacity="0">
+                <path transform="translate(222 344)" d="M-18 2c0-14 16-18 24-10 10-2 14 10 6 18-10 8-28 6-30-8z" fill="#FBFAF5"/>
+              </g>
+
+              <!-- babak 3 dan 4: tumpukan lipatan -->
+              <g id="podA">
+                <ellipse cx="230" cy="492" rx="100" ry="10" fill="#3F5E4A" opacity=".14" filter="url(#soft)"/>
+                <path d="M138 452v24a92 13 0 0 0 184 0v-24z" fill="#FFFFFF" opacity=".5"/>
+                <ellipse cx="230" cy="452" rx="92" ry="13" fill="#FFFFFF" opacity=".8"/>
+              </g>
+              <g class="fold">
+                <rect x="163" y="428" width="134" height="22" rx="9" fill="#FBFAF5" stroke="#E2E0D6"/>
+                <path d="M174 439h112" stroke="#E2E0D6" stroke-linecap="round"/>
+              </g>
+              <g class="fold">
+                <rect x="167" y="406" width="126" height="22" rx="9" fill="#BFD8C8" stroke="#ABC8B6"/>
+                <path d="M178 417h104" stroke="#ABC8B6" stroke-linecap="round"/>
+              </g>
+              <g class="fold">
+                <rect x="165" y="384" width="130" height="22" rx="9" fill="#F3EBD8" stroke="#E2D8C0"/>
+                <path d="M176 395h108" stroke="#E2D8C0" stroke-linecap="round"/>
+              </g>
+              <g class="fold">
+                <rect x="169" y="362" width="122" height="22" rx="9" fill="#D5E6DA" stroke="#BDD5C5"/>
+                <path d="M180 373h100" stroke="#BDD5C5" stroke-linecap="round"/>
+              </g>
+              <g class="fold">
+                <rect x="166" y="334" width="128" height="28" rx="10" fill="#FFFFFF" stroke="#E2E0D6"/>
+                <path d="M212 334l18 14 18-14-6-7h-24z" fill="#FFFFFF" stroke="#DAD8CE" stroke-linejoin="round"/>
+                <path d="M230 348v14" stroke="#E2E0D6" stroke-linecap="round"/>
+              </g>
+              <g id="bottle">
+                <rect x="302" y="392" width="30" height="58" rx="9" fill="url(#gBottle)"/>
+                <rect x="310" y="378" width="14" height="16" rx="3" fill="#F4F5F1" stroke="#D9DCD5"/>
+                <rect x="308" y="412" width="18" height="18" rx="3" fill="#FFFFFF" opacity=".55"/>
+              </g>
+
+              <!-- garis angin -->
+              <path class="wind" pathLength="1" opacity="0" d="M438 248C380 214 316 250 236 222" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              <path class="wind" pathLength="1" opacity="0" d="M444 284C370 300 296 262 188 296" fill="none" stroke="#8FCDB8" stroke-width="3" stroke-linecap="round"/>
+              <path class="wind" pathLength="1" opacity="0" d="M440 316C384 352 322 312 250 348" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              <path class="wind" pathLength="1" opacity="0" d="M452 262C500 232 560 262 620 236" fill="none" stroke="#8FCDB8" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- judul babak 1 sampai 3 -->
+          <div class="hero__copy" aria-hidden="true">
+            <div class="hero__titles">
+              <div class="hero__title hero__title--a">
+                <p class="display">Cucianmu,<br>cara baru.</p>
+                <p class="eyebrow">Lembut · Segar setiap hari</p>
+              </div>
+              <div class="hero__title hero__title--b">
+                <p class="display">Segar,<br>tuntas.</p>
+                <p class="eyebrow">Bersih · Rapi · Siap</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- kenop penunjuk -->
+          <div class="knob" aria-hidden="true">
+            <svg viewBox="0 0 240 190">
+              <defs>
+                <linearGradient id="gKnob" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#FAFAF8"/>
+                  <stop offset=".5" stop-color="#B9BDB7"/>
+                  <stop offset="1" stop-color="#F0F1ED"/>
+                </linearGradient>
+                <radialGradient id="gKnobTop" cx=".4" cy=".35" r=".8">
+                  <stop offset="0" stop-color="#F4F5F2"/>
+                  <stop offset="1" stop-color="#C5C9C3"/>
+                </radialGradient>
+                <path id="knobArc" d="M40 125a80 80 0 0 1 160 0"/>
+              </defs>
+              <path d="M66.500 100.100a59 59 0 0 1 107 0" fill="none" stroke="#2E332F" stroke-opacity=".3" stroke-linecap="round"/>
+              <text class="knob__label" id="lblLembut"><textPath href="#knobArc" startOffset="14%" text-anchor="middle">LEMBUT</textPath></text>
+              <text class="knob__label" id="lblCuci"><textPath href="#knobArc" startOffset="50%" text-anchor="middle">CUCI</textPath></text>
+              <text class="knob__label" id="lblSegar"><textPath href="#knobArc" startOffset="86%" text-anchor="middle">SEGAR</textPath></text>
+              <ellipse cx="120" cy="174" rx="44" ry="6" fill="#2E332F" opacity=".12"/>
+              <circle cx="120" cy="125" r="48" fill="url(#gKnob)" stroke="#B4B8B2"/>
+              <circle cx="120" cy="125" r="40" fill="url(#gKnobTop)"/>
+              <g id="knobDial" transform="rotate(65 120 125)">
+                <path d="M120 89v14" stroke="#3F5E4A" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- kartu bilas -->
+          <div class="rinse-card" aria-hidden="true">
+            <div class="rinse-card__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3.500c3.500 4.200 6 7.300 6 10.300a6 6 0 0 1-12 0c0-3 2.500-6.100 6-10.300z"/></svg>
+              <span>Bilas air<br>bersih</span>
+            </div>
+            <div class="rinse-card__bar"><span></span></div>
+            <div class="rinse-card__statuses">
+              <span class="rinse-card__status rinse-card__status--a">Bilas · 02:15</span>
+              <span class="rinse-card__status rinse-card__status--b">Segar · Selesai</span>
+            </div>
+          </div>
+
+          <!-- babak 4: penutup. Juga tampilan diam tanpa animasi. -->
+          <div class="hero__final">
+            <h1 class="hero__name">SanLaundry</h1>
+            <a class="btn btn--pill" data-wa target="_blank" rel="noopener"
+               href="https://wa.me/6282110233248?text=Halo%20SanLaundry%2C%20saya%20mau%20booking%20laundry%20kiloan.">Booking Jemput</a>
+            <p class="hero__tag">Cucian segar, tanpa repot.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Layanan dan harga ===== -->
+    <section class="section" id="layanan">
+      <div class="wrap">
+        <h2 class="section__title reveal">Pakaianmu, kami rawat.</h2>
+        <div class="service reveal">
+          <div class="service__body">
+            <p class="eyebrow">Layanan</p>
+            <h3 class="service__name">Laundry Kiloan</h3>
+            <p class="service__desc">Dicuci bersih, dikeringkan, dan dilipat rapi. Cukup kirim pesan, cucian kami jemput dan kami antar kembali.</p>
+          </div>
+          <div class="service__price">
+            <p class="price"><span class="price__cur">Rp</span>15.000<span class="price__unit">/kg</span></p>
+            <a class="btn btn--solid" data-wa target="_blank" rel="noopener"
+               href="https://wa.me/6282110233248?text=Halo%20SanLaundry%2C%20saya%20mau%20booking%20laundry%20kiloan.">Booking lewat WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cara kerja ===== -->
+    <section class="section section--tint" id="cara-kerja">
+      <div class="wrap">
+        <p class="eyebrow eyebrow--center reveal">Cara Kerja</p>
+        <h2 class="section__title reveal">Empat langkah, beres.</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h30a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H24l-9 7v-7H9a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z"/><path d="M15 21h18M15 26h11"/></svg>
+            </span>
+            <span class="step__num">01</span>
+            <h3 class="step__name">Pesan</h3>
+            <p class="step__desc">Tekan tombol booking dan kirim pesan lewat WhatsApp.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18h24l-3 22H15z"/><path d="M18 18c0-6 3-10 6-10s6 4 6 10"/><path d="M20 27h8"/></svg>
+            </span>
+            <span class="step__num">02</span>
+            <h3 class="step__name">Dijemput</h3>
+            <p class="step__desc">Cucian kami ambil di alamatmu, lalu ditimbang.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M10 14h28"/><circle cx="24" cy="28" r="8"/><path d="M19 29c2-2 3 1 5-1s3 1 5-1"/><path d="M15 10h4"/></svg>
+            </span>
+            <span class="step__num">03</span>
+            <h3 class="step__name">Dicuci</h3>
+            <p class="step__desc">Dicuci bersih, dikeringkan, dan dilipat rapi.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22 24 9l16 13"/><path d="M12 20v19h24V20"/><path d="M20 39V28h8v11"/></svg>
+            </span>
+            <span class="step__num">04</span>
+            <h3 class="step__name">Diantar</h3>
+            <p class="step__desc">Pakaian segar kembali ke depan pintumu.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Tentang ===== -->
+    <section class="section" id="tentang">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow eyebrow--center reveal">Tentang</p>
+        <p class="about reveal" data-isi="tentang">Capek mencuci dan menyetrika? Serahkan ke SanLaundry. Kami laundry kiloan dengan layanan antar-jemput langsung ke rumah Anda. Setiap pakaian dipilah dan dicuci dengan teliti, sehingga kembali bersih, wangi segar, dan rapi siap pakai. Hemat waktu, hemat tenaga, tinggal santai di rumah.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <p class="footer__brand">SanLaundry</p>
+        <p class="footer__tag">Cucian segar, tanpa repot.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Alamat</p>
+        <p data-isi="alamat">Jl. Contoh No. 1, Kota Anda</p>
+      </div>
+      <div>
+        <p class="eyebrow">Jam buka</p>
+        <p data-isi="jamBuka">Setiap hari, 08.00 – 20.00</p>
+      </div>
+      <div>
+        <p class="eyebrow">Kontak</p>
+        <p data-isi="teleponTampil">0821-1023-3248</p>
+        <a class="footer__wa" data-wa target="_blank" rel="noopener"
+           href="https://wa.me/6282110233248?text=Halo%20SanLaundry%2C%20saya%20mau%20booking%20laundry%20kiloan.">Chat WhatsApp →</a>
+      </div>
+    </div>
+    <div class="wrap footer__base">
+      <p>© 2026 SanLaundry</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/hero.js"></script>
+</body>
+</html>
