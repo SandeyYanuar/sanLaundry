@@ -1,0 +1,10 @@
+# Tidak diunggah ke GitHub
+.agents/
+.claude/
+docs/
+skills-lock.json
+
+# Berkas sementara Wrangler dan sistem
+.wrangler/
+node_modules/
+.DS_Store
