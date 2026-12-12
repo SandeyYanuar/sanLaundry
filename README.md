@@ -2,6 +2,12 @@
 
 Halaman promosi satu halaman untuk SanLaundry, laundry kiloan Rp15.000/kg dengan layanan antar-jemput. Saat halaman digulir, adegan pembuka bercerita dalam empat babak: pakaian kusut masuk ke mesin cuci, dibilas air bersih, lalu kembali terlipat rapi. Semua tombol booking membuka WhatsApp dengan pesan yang sudah terisi.
 
+**Lihat halamannya: [sanlaundry.newwie2801.workers.dev](https://sanlaundry.newwie2801.workers.dev)**
+
+## Tangkapan layar
+
+![Bagian atas halaman promosi SanLaundry](screenshots/halaman.jpg)
+
 ## Isi halaman
 
 - Pembuka: cerita mesin cuci yang mengikuti gulir
