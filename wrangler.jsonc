@@ -1,0 +1,8 @@
+{
+  "name": "sanlaundry",
+  "compatibility_date": "2026-12-12",
+  // Hanya folder public yang diunggah ke Cloudflare.
+  "assets": {
+    "directory": "./public"
+  }
+}
